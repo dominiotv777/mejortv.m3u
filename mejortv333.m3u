@@ -18,8 +18,8 @@ https://tvstream.alojawebgt.net:3434/live/buzzertvlive.m3u8
 #EXTINF:-1 tvg-chno-"006",CASCARA RD (SERIES PELICULAS) SI NO TIENES SEÑAL VOLVEMOS PRONTO. CARGANDO CONTENIDO..... 
 https://ss2.tvrdomi.com:1936/cascaratv/cascaratv/chunklist.m3u8
 
-#EXTINF:-1 tvg-chno-"007",DOBLE C PE. ( PELICULAS,VARIADO) SI NO TIENES SEÑAL VOLVEMOS PRONTO. CARGANDO CONTENIDO.....
-https://rtmp.eliniktech.com/DobleC/tracks-v1/index.m3u8
+#EXTINF:-1 tvg-chno-"007",DOBLE C PE ( PELICULAS,VARIADO) SI NO TIENES SEÑAL VOLVEMOS PRONTO. CARGANDO CONTENIDO.....
+https://rtmp.eliniktech.com/DobleC/index.m3u8
 
 #EXTINF:-1 tvg-chno-"008",PALMAR RD (PELICULAS, SERIES) SI NO TIENES SEÑAL VOLVEMOS PRONTO. EN OCASIONES CARGAMOS CONTENIDO. 
 https://streamunoapp.com:3255/live/palmartvlive.m3u8     
