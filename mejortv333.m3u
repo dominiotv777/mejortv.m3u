@@ -202,7 +202,7 @@ https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/clan_int_main_360.m3u8
 http://181.78.8.199:8000/play/a0dn/index.m3u8
 
 #EXTINF:-1 tvg-chno-"068",MAXANIME (PELICULAS ANIMADAS) SI NO TIENES SEÑAL VOLVEMOS PRONTO. EN OCASIONES CARGAMOS CONTENIDO....
-https://cdnlive.klicgo.net/hls/maxanime/0_1/index.m3u8
+https://cdnlive.klicgo.net/hls/maxanime/index.m3u8
 
 #EXTINF:-1 tvg-chno-"069",CANAL INFANTI (ANIMADOS,PELICULAS, SERIES) SI NO TIENES SEÑAL VOLVEMOS PRONTO. EN OCASIONES CARGAMOS CONTENIDO.....
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/canalinfantil/playlist.m3u8
