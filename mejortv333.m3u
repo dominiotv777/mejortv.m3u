@@ -231,8 +231,8 @@ https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8
 #EXTINF:-1 tvg-chno-"077",RT (NOTICIAS, VARIADO) SI NO TIENES SEÑAL VOLVEMOS PRONTO. EN OCASIONES CARGAMOS CONTENIDO
 https://rt-esp.rttv.com/live/rtesp/playlist_800Kb.m3u8
 
-#EXTINF:-1 tvg-chno-"078",ANC TELEVISION COL. (VARIADO) SI NO TIENES SEÑAL VOLVEMOS PRONTO.
-https://live.amelbatv.co:81/anctvlive/index.m3u8
+#EXTINF:-1 tvg-chno-"078",RCN NOTICIAS. (VARIADO) SI NO TIENES SEÑAL VOLVEMOS PRONTO.
+https://jmp2.uk/plu-67d9b0ebc290c9499046e88f.m3u8
 
 #EXTINF:-1 tvg-chno-"079",NTN 24. 
 https://stream1.bitred.cl/ntn24/index.m3u8
